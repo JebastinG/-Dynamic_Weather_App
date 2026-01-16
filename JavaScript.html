@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="JavaScript.css">
+</head>
+<body>
+    
+    <form class="weatherFrom">
+        <input type="text" placeholder="Enter city name" id="cityInput" required>
+        <button type="submit">Get Weather</button>
+    </form>
+    <div class="card" style="display: none;">
+        <div class="weatherIcon">
+            <img id="weatherIcon" src="" alt="Weather Icon">
+        </div>
+        <div class="weatherInfo">
+            <h2 id="cityName">City Name</h2>
+            <p id="temperature">Temperature: --°C</p>
+            <p id="humidity">Humidity: --%</p>
+            <p id="windSpeed">Wind Speed: -- km/h</p>
+        </div>
+    </div>
+    <script src="JavaScript.js"></script>
+</body>
+</html>
